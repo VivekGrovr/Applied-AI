@@ -27,3 +27,4 @@ runs/
 *.parquet
 *.mp4
 *.avi
+scraped_articles/
