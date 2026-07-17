@@ -1,0 +1,6 @@
+numpy<2
+pandas
+matplotlib
+scikit-learn
+scikit-surprise
+jupyterlab
