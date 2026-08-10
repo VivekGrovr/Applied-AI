@@ -1,0 +1,8 @@
+pyspark==3.5.4
+pymongo
+pymysql
+python-dotenv
+duckdb
+matplotlib
+openpyxl
+jupyterlab
