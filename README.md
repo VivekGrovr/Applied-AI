@@ -1,6 +1,6 @@
 # Vivek Grover - Applied AI Portfolio
 
-This is a separate, privacy-safe portfolio created for the Career Development Online Portfolio assignment. It presents verified Applied AI, machine-learning, NLP, big-data, education, and employment information without publishing transcripts, certificate scans, phone numbers, street addresses, or student identifiers.
+This portfolio was created for the Career Development Online Portfolio assignment. It presents verified Applied AI, machine-learning, NLP, big-data, education, and employment information. The downloadable resume is published exactly as provided by Vivek and includes the contact information shown in the original document.
 
 ## Local preview
 

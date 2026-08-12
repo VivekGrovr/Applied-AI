@@ -44,5 +44,11 @@ test("packages the portfolio and resume as public assets", async () => {
         import.meta.url,
       ),
     ),
+    access(
+      new URL(
+        "../public/assets/resume/Vivek_Grover_Data_AI_Resume.pages",
+        import.meta.url,
+      ),
+    ),
   ]);
 });

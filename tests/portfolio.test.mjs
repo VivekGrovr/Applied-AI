@@ -4,6 +4,7 @@ import { test } from "node:test";
 
 const indexPath = new URL("../index.html", import.meta.url);
 const resumePath = new URL("../assets/resume/Vivek_Grover_Data_AI_Resume.pdf", import.meta.url);
+const resumeSourcePath = new URL("../assets/resume/Vivek_Grover_Data_AI_Resume.pages", import.meta.url);
 
 const requiredSectionIds = [
   "profile",
@@ -80,6 +81,6 @@ test("public page excludes sensitive identifiers and local paths", () => {
 });
 
 test("downloadable resume exists", () => {
-  assert.ok(existsSync(resumePath), "privacy-safe resume PDF must exist");
+  assert.ok(existsSync(resumePath), "provided resume PDF must exist");
+  assert.ok(existsSync(resumeSourcePath), "original Pages resume source must exist");
 });
-
