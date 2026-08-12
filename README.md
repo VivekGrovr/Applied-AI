@@ -18,5 +18,15 @@ node --test tests/portfolio.test.mjs
 
 ## Deployment
 
-The site is designed for GitHub Pages from the root of the `main` branch in the public `viki21n5h/online-portfolio` repository.
+The standalone portfolio is published from the root of the `main` branch in
+[`VivekGrovr/Applied-AI-Portfolio`](https://github.com/VivekGrovr/Applied-AI-Portfolio).
 
+### Netlify
+
+1. Import the GitHub repository into Netlify.
+2. Leave the build command empty.
+3. Set the publish directory to `.` (the repository root).
+4. Deploy the site.
+
+The root `index.html` is the production entry point. No framework build is
+required for the portfolio.

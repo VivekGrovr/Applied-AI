@@ -1,9 +1,26 @@
-tmp/*
-!tmp/.gitkeep
+# macOS and Windows metadata
 .DS_Store
+Thumbs.db
+
+# Environment files and private configuration
+.env
+.env.*
+!.env.example
+
+# Dependencies and generated build output
 node_modules/
+dist/
+.next/
+.vinext/
+.open-next/
+.netlify/
+coverage/
+
+# Test and QA output
 playwright-report/
 test-results/
 .omo/evidence/
-dist/
-tmp/*.tar.gz
+
+# Temporary files (keep the tracked placeholder)
+tmp/*
+!tmp/.gitkeep
