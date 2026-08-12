@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio Primitive Showcase</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to components</a>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="site-mark" href="#main-content" aria-label="Vivek Grover portfolio home">
+          <span class="signal-dot" aria-hidden="true"></span>
+          <span>VG / Applied AI</span>
+        </a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="showcase-nav" data-menu-button>
+          <span>Menu</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+        <nav id="showcase-nav" class="site-nav" aria-label="Showcase navigation" data-navigation data-open="false">
+          <a href="#actions">Actions</a>
+          <a href="#projects">Projects</a>
+          <a href="#credentials">Credentials</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="section">
+        <div class="container showcase-stack">
+          <header class="section-header">
+            <p class="overline">Component proof / 01</p>
+            <h1>Portfolio primitives</h1>
+            <p class="section-lead">A state and responsive harness for the public portfolio system.</p>
+          </header>
+
+          <section id="actions" class="showcase-panel" aria-labelledby="actions-title">
+            <h2 id="actions-title">Actions and labels</h2>
+            <div class="action-cluster">
+              <a class="action action-primary" href="#projects">View projects <span aria-hidden="true">→</span></a>
+              <a class="action action-secondary" href="#credentials">Download resume <span aria-hidden="true">↓</span></a>
+              <a class="inline-link" href="#credentials">Read education details <span aria-hidden="true">→</span></a>
+            </div>
+            <div class="chip-list" aria-label="Example skill labels">
+              <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Machine learning</span><span class="chip">Hadoop</span>
+            </div>
+          </section>
+
+          <section id="projects" class="showcase-panel" aria-labelledby="projects-title">
+            <h2 id="projects-title">Project index and cards</h2>
+            <div class="project-index" aria-label="Project index">
+              <a class="index-item" href="#project-example"><span class="index-number">01</span><span>Data Pipeline</span><span aria-hidden="true">→</span></a>
+              <a class="index-item" href="#project-example"><span class="index-number">02</span><span>Machine Learning</span><span aria-hidden="true">→</span></a>
+              <a class="index-item" href="#project-example"><span class="index-number">03</span><span>NLP</span><span aria-hidden="true">→</span></a>
+            </div>
+            <article id="project-example" class="project-card">
+              <div class="project-meta"><span>01 / Group project</span><span>Big data</span></div>
+              <h3>End-to-End Big Data Pipeline</h3>
+              <p>A concise project statement proves the card's readable measure and hierarchy.</p>
+              <dl class="project-details">
+                <div><dt>Contribution</dt><dd>Data preparation and analysis</dd></div>
+                <div><dt>Tools</dt><dd>HDFS, Pig, Hive, SSIS, SSAS</dd></div>
+              </dl>
+            </article>
+          </section>
+
+          <section id="credentials" class="showcase-panel" aria-labelledby="credentials-title">
+            <h2 id="credentials-title">Credentials and contact</h2>
+            <ol class="credential-list">
+              <li class="credential-entry"><span class="credential-date">2026 - present</span><div><h3>Applied A.I. Solutions Development</h3><p>George Brown Polytechnic</p></div></li>
+            </ol>
+            <div class="contact-grid">
+              <a class="contact-link" href="mailto:VivekGrover@georgebrown.ca"><span aria-hidden="true">@</span><span><strong>Email</strong><small>VivekGrover@georgebrown.ca</small></span></a>
+              <a class="contact-link" href="https://github.com/viki21n5h"><span aria-hidden="true">&lt;/&gt;</span><span><strong>GitHub</strong><small>viki21n5h</small></span></a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

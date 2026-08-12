@@ -1,0 +1,7 @@
+tmp/*
+!tmp/.gitkeep
+.DS_Store
+node_modules/
+playwright-report/
+test-results/
+
