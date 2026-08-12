@@ -165,7 +165,7 @@ svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: currentColor; stroke-wi
 
 .project-stack { display: grid; gap: var(--space-6); }
 .project-case { padding: var(--space-6); scroll-margin-top: 6rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-card); }
-.case-header { display: flex; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-8); }
+.case-header { display: flex; align-items: flex-start; justify-content: space-between; gap: var(--space-4); margin-bottom: var(--space-8); }
 .case-header > div { min-width: 0; }
 .case-header h3 { max-width: 22ch; font-size: clamp(1.75rem, 4vw, 2.5rem); }
 .case-year { flex: 0 0 auto; color: var(--color-muted); font-family: var(--font-mono); font-size: var(--type-small); white-space: nowrap; }
