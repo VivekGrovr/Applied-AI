@@ -20,6 +20,8 @@ const requiredProjectNames = [
   "End-to-End Big Data Pipeline",
   "Palmer Penguins Machine-Learning Classification",
   "Prescription Information Parser",
+  "AutoFeatureSelector Tool",
+  "Real Estate Price Prediction",
 ];
 
 const requiredCredentials = [

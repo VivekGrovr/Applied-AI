@@ -6,11 +6,11 @@
 - Lazyweb: 2 desktop queries, 2 screens viewed (`caboodle-studio` portfolio and Codecademy projects) -> harvested a concise proof-first profile, categorical skills, grid-based project summaries, prominent project metadata, and a long-page information hierarchy that remains easy to scan.
 - UI/UX database: queried `applied AI student data science portfolio professional editorial` and `professional portfolio accessibility responsive` -> retained a neutral canvas, sparse blue accent, clear grid, 16px minimum body text, explicit focus, and 375/768/1280 responsive checks; rejected the suggested Exo/Roboto Mono pairing because it conflicts with the chosen warm editorial reference and minimalist anti-generic constraints.
 - Imagen drafts: `/Users/vivekgrover/.codex/generated_images/019ff447-aa82-79e2-ae92-194a093b4ae7/exec-0da6cd79-7fea-495a-8140-abb0b67107fe.png` and `/Users/vivekgrover/.codex/generated_images/019ff447-aa82-79e2-ae92-194a093b4ae7/exec-e3371040-ee19-4018-be35-5d34080a788f.png` -> selected the second draft as the reference-fidelity contract for its indexed project-dossier rail, oversized name, and restrained Swiss structure; carry forward the first draft's warmer paper texture and softer data-card depth. Generated example facts are not content authority and must be replaced by verified portfolio facts.
-- Direction: a warm, precise project dossier. The signature is a numbered `01 / 02 / 03` index that connects the hero to the three verified work samples, making the academic evidence visible before the visitor scrolls.
+- Direction: a warm, precise project dossier. The signature is a numbered `01` through `05` index that connects the hero to five verified work samples, making the academic evidence visible before the visitor scrolls.
 
 ## 1. Atmosphere & Identity
 
-The portfolio feels like a carefully prepared technical dossier: calm, specific, approachable, and credible. It combines Swiss grid discipline with warm paper surfaces so a professor can grade it quickly and an employer can understand Vivek's direction without deciphering visual effects. The memorable moment is the three-part project index in the opening view, echoed by numbered project cards below. Visual polish comes from type scale, thin rules, paper texture, and exact alignment rather than decorative animation.
+The portfolio feels like a carefully prepared technical dossier: calm, specific, approachable, and credible. It combines Swiss grid discipline with warm paper surfaces so a professor can grade it quickly and an employer can understand Vivek's direction without deciphering visual effects. The memorable moment is the five-part project index in the opening view, echoed by numbered project cards below. Visual polish comes from type scale, thin rules, paper texture, and exact alignment rather than decorative animation.
 
 ### Brief and users
 
@@ -160,7 +160,7 @@ All intent spacing uses a 4px base.
 - **Variants**: group project and individual project labels.
 - **States**: default, hover border emphasis, focus-within ring, active link state.
 - **Accessibility**: group contribution is stated in text; cards are articles; no whole-card nested links.
-- **Layout**: one column mobile, three columns desktop, equal visual weight without forced fixed height.
+- **Layout**: one column mobile, two detail columns at tablet width, and four detail columns desktop, with equal visual weight and no forced fixed height.
 
 ### Credential Entry
 

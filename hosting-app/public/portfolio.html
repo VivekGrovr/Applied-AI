@@ -130,13 +130,15 @@
               <p class="overline">03 / Selected work</p>
               <h2 id="projects-title">Projects with a clear problem, process, and result.</h2>
             </div>
-            <p class="section-lead">Three academic builds spanning big data, classification, and natural language processing.</p>
+            <p class="section-lead">Five academic builds spanning big data, machine learning, natural language processing, and predictive modelling.</p>
           </div>
 
           <nav class="project-index" aria-label="Project index">
             <a class="index-item" href="#project-big-data"><span class="index-number">01</span><span>End-to-End Big Data Pipeline</span><span aria-hidden="true">↓</span></a>
             <a class="index-item" href="#project-penguins"><span class="index-number">02</span><span>Palmer Penguins Machine-Learning Classification</span><span aria-hidden="true">↓</span></a>
             <a class="index-item" href="#project-parser"><span class="index-number">03</span><span>Prescription Information Parser</span><span aria-hidden="true">↓</span></a>
+            <a class="index-item" href="#project-feature-selector"><span class="index-number">04</span><span>AutoFeatureSelector Tool</span><span aria-hidden="true">↓</span></a>
+            <a class="index-item" href="#project-real-estate"><span class="index-number">05</span><span>Real Estate Price Prediction</span><span aria-hidden="true">↓</span></a>
           </nav>
 
           <div class="project-stack">
@@ -179,6 +181,34 @@
                 <div><dt>Approach</dt><dd>Created token and part-of-speech features, trained a Conditional Random Field model, and implemented save, load, evaluation, and prediction steps.</dd></div>
                 <div><dt>Result</dt><dd>Produced a reusable parsing workflow while documenting the limitations caused by sparse classes in the available training data.</dd></div>
                 <div><dt>Tools</dt><dd>Python · CRF · NLP · POS tagging · Jupyter</dd></div>
+              </dl>
+            </article>
+
+            <article class="project-case" id="project-feature-selector">
+              <header class="case-header">
+                <div><p class="overline">Project 04 / Machine learning / Feature selection</p><h3>AutoFeatureSelector Tool</h3></div>
+                <span class="case-year">2026</span>
+              </header>
+              <p class="case-summary">Developed a Python workflow that compares multiple feature-selection methods and ranks the most consistently useful features for a classification task.</p>
+              <dl class="project-details">
+                <div><dt>Challenge</dt><dd>Identify a defensible subset of useful player attributes from a wide FIFA 19 dataset for an overall-rating classification task.</dd></div>
+                <div><dt>Approach</dt><dd>Preprocessed numeric and categorical features, then combined votes from Pearson correlation, Chi-square, RFE, logistic regression, Random Forest, and LightGBM selectors.</dd></div>
+                <div><dt>Result</dt><dd>Created a reusable selector that accepts a dataset path and chosen methods, then returns features ranked by agreement across the methods.</dd></div>
+                <div><dt>Tools</dt><dd>Python · Pandas · scikit-learn · LightGBM · Jupyter</dd></div>
+              </dl>
+            </article>
+
+            <article class="project-case" id="project-real-estate">
+              <header class="case-header">
+                <div><p class="overline">Project 05 / Machine learning / Regression</p><h3>Real Estate Price Prediction</h3></div>
+                <span class="case-year">2026</span>
+              </header>
+              <p class="case-summary">Built and evaluated a linear-regression model to explore how property and location factors relate to unit-area house prices.</p>
+              <dl class="project-details">
+                <div><dt>Challenge</dt><dd>Prepare a real-estate dataset and develop a baseline predictive model while examining the influence of available features.</dd></div>
+                <div><dt>Approach</dt><dd>Inspected dataset quality, split training and test data, trained a scikit-learn Linear Regression model, evaluated R-squared performance, and visualized relationships with regression plots.</dd></div>
+                <div><dt>Result</dt><dd>Delivered a reproducible notebook that connects preprocessing, model training, evaluation, and feature-level visual analysis.</dd></div>
+                <div><dt>Tools</dt><dd>Python · Pandas · scikit-learn · Seaborn · Matplotlib</dd></div>
               </dl>
             </article>
           </div>
